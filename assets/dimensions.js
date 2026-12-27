@@ -1,0 +1,147 @@
+const dimensions = {
+  "contact-art": [
+    832,
+    1248,
+    547
+  ],
+  "hero": [
+    1344,
+    756,
+    680
+  ],
+  "metal-leaf": [
+    864,
+    1152,
+    615
+  ],
+  "metal-totems": [
+    864,
+    1152,
+    615
+  ],
+  "metal-wall": [
+    1024,
+    1024,
+    680
+  ],
+  "process-1": [
+    864,
+    1152,
+    615
+  ],
+  "process-2": [
+    864,
+    1152,
+    615
+  ],
+  "process-3": [
+    864,
+    1152,
+    615
+  ],
+  "process-4": [
+    864,
+    1152,
+    615
+  ],
+  "process-6": [
+    864,
+    1152,
+    615
+  ],
+  "process-7": [
+    864,
+    1152,
+    615
+  ],
+  "process-8": [
+    864,
+    1152,
+    615
+  ],
+  "work-campus": [
+    1344,
+    756,
+    680
+  ],
+  "work-ceremonial": [
+    1344,
+    756,
+    680
+  ],
+  "work-cultural": [
+    1344,
+    756,
+    680
+  ],
+  "work-devotional": [
+    1344,
+    756,
+    680
+  ],
+  "work-gateway": [
+    1344,
+    756,
+    680
+  ],
+  "work-illuminated": [
+    1344,
+    756,
+    680
+  ],
+  "work-mural": [
+    1344,
+    756,
+    680
+  ],
+  "work-objects": [
+    864,
+    1152,
+    615
+  ],
+  "work-sculpture-face": [
+    756,
+    1344,
+    461
+  ],
+  "work-sculpture": [
+    1248,
+    832,
+    680
+  ],
+  "work-stagecraft": [
+    1344,
+    756,
+    680
+  ],
+  "work-temple": [
+    1024,
+    1024,
+    680
+  ],
+  "work-thematic": [
+    1344,
+    756,
+    680
+  ],
+  "work-theme-stage": [
+    1248,
+    832,
+    680
+  ],
+  "work-theme": [
+    1344,
+    756,
+    680
+  ],
+  "work-wallart": [
+    864,
+    1152,
+    615
+  ],
+  "design-cad": [
+    1212,
+    820,
+    680
+  ]
+};
